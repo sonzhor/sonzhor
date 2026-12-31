@@ -10,18 +10,6 @@ Full-Stack & AI Developer based in Kazakhstan, focused on building interactive w
   <img src="https://skillicons.dev/icons?i=py,js,ts,nodejs,express,fastapi,postgres,git,github,docker" alt="Tech Stack" />
 </p>
 
----
-
-### Featured Projects
-
-* **GAS Platform**
-  * Interactive EdTech web platform for geography learning and Olympiad preparation.
-  * Features randomized testing systems, error review mechanisms, and tiered user access (PRO subscriptions).
-
-* **AI & Hackathon Prototypes**
-  * Developed automated support systems and experimental web tools during competitive hackathons.
-
----
 
 ### Connect with me
 
